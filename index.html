@@ -1,0 +1,2208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <!-- Primary SEO Meta Tags -->
+  <title>Nomadica | Bespoke Luxury Travel & Curated Global Expeditions</title>
+  <meta name="title" content="Nomadica | Bespoke Luxury Travel & Curated Global Expeditions" />
+  <meta name="description" content="Discover extraordinary destinations with Nomadica. Handcrafted luxury tours, private guided expeditions, and sustainable travel experiences across 120+ destinations worldwide." />
+  <meta name="keywords" content="luxury travel agency, curated tours, bespoke vacations, adventure expeditions, international travel, Amalfi Coast, Patagonia, Aurora Borealis tours, Nomadica" />
+  <meta name="author" content="Nomadica Travel" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://www.nomadicatravel.example/" />
+  <meta name="theme-color" content="#10b981" />
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.nomadicatravel.example/" />
+  <meta property="og:title" content="Nomadica | Bespoke Luxury Travel & Curated Global Expeditions" />
+  <meta property="og:description" content="Handcrafted itineraries, local expert guides, and 24/7 concierge support across 120+ breathtaking destinations." />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=1200&q=80" />
+  <meta property="og:site_name" content="Nomadica" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:url" content="https://www.nomadicatravel.example/" />
+  <meta name="twitter:title" content="Nomadica | Bespoke Luxury Travel & Curated Global Expeditions" />
+  <meta name="twitter:description" content="Explore handpicked destinations and seamless guided tours around the globe." />
+  <meta name="twitter:image" content="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=1200&q=80" />
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "TravelAgency",
+    "name": "Nomadica",
+    "url": "https://www.nomadicatravel.example/",
+    "logo": "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=400&q=80",
+    "description": "Bespoke luxury travel agency specializing in curated expeditions across 120+ destinations worldwide.",
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.9",
+      "reviewCount": "4500"
+    },
+    "priceRange": "$$$"
+  }
+  </script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Raleway:wght@600;700;800&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
+
+  <!-- Bootstrap CSS (5.3.8) -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+    crossorigin="anonymous"
+  />
+
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
+
+  <!-- AOS (Animate On Scroll) -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+
+  <style>
+    /*--------------------------------------------------------------
+    # Font & Color Variables
+    --------------------------------------------------------------*/
+    :root {
+      --default-font: "Roboto", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      --heading-font: "Raleway", sans-serif;
+      --nav-font: "Poppins", sans-serif;
+
+      --background-color: #f9fafb;
+      --default-color: #374151;
+      --heading-color: #111827;
+      --accent-color: #10b981;
+      --accent-hover: #059669;
+      --surface-color: #ffffff;
+      --contrast-color: #ffffff;
+
+      --nav-color: #ffffff;
+      --nav-hover-color: #10b981;
+      --nav-mobile-background-color: #ffffff;
+      --nav-dropdown-background-color: #ffffff;
+      --nav-dropdown-color: #374151;
+      --nav-dropdown-hover-color: #10b981;
+
+      scroll-behavior: smooth;
+    }
+
+    .light-background {
+      --background-color: #f9fafb;
+      --surface-color: #ffffff;
+    }
+
+    .dark-background {
+      --background-color: #031013;
+      --default-color: #ffffff;
+      --heading-color: #ffffff;
+      --surface-color: #112226;
+      --contrast-color: #ffffff;
+    }
+
+    /*--------------------------------------------------------------
+    # Base Styling
+    --------------------------------------------------------------*/
+    body {
+      color: var(--default-color);
+      background-color: var(--background-color);
+      font-family: var(--default-font);
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      color: var(--heading-color);
+      font-family: var(--heading-font);
+      font-weight: 700;
+    }
+
+    a {
+      color: var(--accent-color);
+      text-decoration: none;
+      transition: all 0.3s ease;
+    }
+
+    a:hover {
+      color: var(--accent-hover);
+    }
+
+    .section {
+      padding: 85px 0;
+      position: relative;
+      background-color: var(--background-color);
+      scroll-margin-top: 72px;
+    }
+
+    .section-title {
+      text-align: center;
+      padding-bottom: 50px;
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    .section-title h2 {
+      font-size: 2.25rem;
+      font-weight: 800;
+      margin-bottom: 12px;
+      position: relative;
+      display: inline-block;
+    }
+
+    .section-title h2::after {
+      content: "";
+      display: block;
+      width: 56px;
+      height: 3px;
+      background: var(--accent-color);
+      margin: 12px auto 0;
+      border-radius: 2px;
+    }
+
+    .section-title p {
+      color: #6b7280;
+      font-size: 1.05rem;
+      margin-bottom: 0;
+    }
+
+    /*--------------------------------------------------------------
+    # Header & Navigation
+    --------------------------------------------------------------*/
+    .header {
+      padding: 16px 0;
+      transition: all 0.35s ease;
+      z-index: 997;
+    }
+
+    .header.scrolled {
+      background: rgba(3, 16, 19, 0.94);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      padding: 12px 0;
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.25);
+    }
+
+    .header .logo .sitename {
+      font-size: 1.75rem;
+      font-weight: 800;
+      color: #ffffff;
+      margin: 0;
+      letter-spacing: -0.5px;
+    }
+
+    .header .logo .sitename span {
+      color: var(--accent-color);
+    }
+
+    .navmenu ul {
+      list-style: none;
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      margin: 0;
+      padding: 0;
+    }
+
+    .navmenu a {
+      font-family: var(--nav-font);
+      color: var(--nav-color);
+      font-size: 0.95rem;
+      font-weight: 500;
+      position: relative;
+      padding: 6px 0;
+    }
+
+    .navmenu a::after {
+      content: "";
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 0;
+      height: 2px;
+      background-color: var(--accent-color);
+      transition: width 0.3s ease;
+    }
+
+    .navmenu a:hover,
+    .navmenu a.active {
+      color: var(--nav-hover-color);
+    }
+
+    .navmenu a:hover::after,
+    .navmenu a.active::after {
+      width: 100%;
+    }
+
+    /* Dropdown */
+    .navmenu .dropdown {
+      position: relative;
+    }
+
+    .navmenu .dropdown ul {
+      display: block;
+      position: absolute;
+      top: 130%;
+      left: 0;
+      min-width: 210px;
+      padding: 10px 0;
+      background: var(--nav-dropdown-background-color);
+      border-radius: 12px;
+      box-shadow: 0 15px 35px rgba(0, 0, 0, 0.14);
+      opacity: 0;
+      visibility: hidden;
+      transition: all 0.25s ease;
+      z-index: 99;
+    }
+
+    .navmenu .dropdown:hover > ul {
+      opacity: 1;
+      visibility: visible;
+      top: 100%;
+    }
+
+    .navmenu .dropdown ul a {
+      color: var(--nav-dropdown-color);
+      padding: 8px 20px;
+      display: block;
+      font-size: 0.9rem;
+    }
+
+    .navmenu .dropdown ul a::after {
+      display: none;
+    }
+
+    .navmenu .dropdown ul a:hover {
+      color: var(--nav-dropdown-hover-color);
+      background: rgba(16, 185, 129, 0.06);
+      padding-left: 24px;
+    }
+
+    .btn-getstarted {
+      background: var(--accent-color);
+      color: var(--contrast-color);
+      font-family: var(--nav-font);
+      font-weight: 600;
+      font-size: 0.9rem;
+      padding: 10px 24px;
+      border-radius: 50px;
+      border: none;
+      cursor: pointer;
+      box-shadow: 0 4px 15px rgba(16, 185, 129, 0.35);
+      transition: all 0.3s ease;
+    }
+
+    .btn-getstarted:hover {
+      background: var(--accent-hover);
+      color: #ffffff;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 22px rgba(16, 185, 129, 0.45);
+    }
+
+    .mobile-nav-toggle {
+      color: #ffffff;
+      font-size: 1.9rem;
+      cursor: pointer;
+      line-height: 1;
+      z-index: 1000;
+    }
+
+    @media (max-width: 1199px) {
+      .navmenu ul {
+        display: none;
+        position: fixed;
+        inset: 72px 16px auto 16px;
+        background: var(--nav-mobile-background-color);
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        padding: 18px 22px;
+        border-radius: 16px;
+        box-shadow: 0 20px 50px rgba(0, 0, 0, 0.32);
+        max-height: 82vh;
+        overflow-y: auto;
+      }
+
+      .navmenu.mobile-active ul {
+        display: flex;
+      }
+
+      .navmenu ul li {
+        width: 100%;
+      }
+
+      .navmenu ul a {
+        color: #1f2937;
+        display: block;
+        padding: 12px 0;
+        border-bottom: 1px solid #f3f4f6;
+      }
+
+      .navmenu ul a::after {
+        display: none;
+      }
+
+      .navmenu ul li.mobile-cta-item {
+        padding-top: 14px;
+      }
+
+      .navmenu ul li.mobile-cta-item .btn-getstarted {
+        width: 100%;
+        text-align: center;
+        display: block;
+        padding: 12px 20px;
+      }
+
+      .navmenu .dropdown ul {
+        position: static;
+        box-shadow: none;
+        opacity: 1;
+        visibility: visible;
+        display: none;
+        padding-left: 16px;
+      }
+
+      .navmenu .dropdown.dropdown-active > ul {
+        display: block;
+      }
+    }
+
+    /*--------------------------------------------------------------
+    # Travel Hero Section
+    --------------------------------------------------------------*/
+    .travel-hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      padding: 140px 0 90px;
+      position: relative;
+      background:
+        linear-gradient(180deg, rgba(3, 16, 19, 0.72) 0%, rgba(3, 16, 19, 0.58) 50%, rgba(3, 16, 19, 0.92) 100%),
+        url("https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=1920&q=85") center center / cover no-repeat fixed;
+    }
+
+    .hero-content .badge-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(16, 185, 129, 0.16);
+      border: 1px solid rgba(16, 185, 129, 0.45);
+      color: #6ee7b7;
+      padding: 8px 18px;
+      border-radius: 50px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+      margin-bottom: 22px;
+      backdrop-filter: blur(6px);
+    }
+
+    .hero-content h1 {
+      font-size: clamp(2.6rem, 5.5vw, 4.4rem);
+      font-weight: 800;
+      line-height: 1.12;
+      margin-bottom: 20px;
+      color: #ffffff;
+    }
+
+    .hero-content h1 .typed-text {
+      color: var(--accent-color);
+    }
+
+    .hero-content p {
+      font-size: 1.12rem;
+      color: rgba(255, 255, 255, 0.84);
+      max-width: 650px;
+      margin: 0 auto;
+      line-height: 1.7;
+    }
+
+    .btn-explore {
+      background: var(--accent-color);
+      color: #fff;
+      font-weight: 600;
+      padding: 13px 28px;
+      border-radius: 50px;
+      display: inline-flex;
+      align-items: center;
+      transition: all 0.3s ease;
+      box-shadow: 0 8px 25px rgba(16, 185, 129, 0.35);
+    }
+
+    .btn-explore:hover {
+      background: var(--accent-hover);
+      color: #fff;
+      transform: translateY(-3px);
+    }
+
+    .btn-browse {
+      background: rgba(255, 255, 255, 0.1);
+      color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      font-weight: 600;
+      padding: 13px 28px;
+      border-radius: 50px;
+      backdrop-filter: blur(6px);
+      transition: all 0.3s ease;
+    }
+
+    .btn-browse:hover {
+      background: #fff;
+      color: #031013;
+      transform: translateY(-3px);
+    }
+
+    /* Search Bar */
+    .search-bar {
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(10px);
+      padding: 22px 26px;
+      border-radius: 20px;
+      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.35);
+      color: #111827;
+    }
+
+    .search-bar label {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      color: #6b7280;
+      margin-bottom: 6px;
+      display: block;
+    }
+
+    .search-bar .input-icon {
+      position: relative;
+    }
+
+    .search-bar .input-icon i {
+      position: absolute;
+      left: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--accent-color);
+      font-size: 1rem;
+    }
+
+    .search-bar .input-icon .form-control {
+      padding-left: 36px;
+    }
+
+    .search-bar .form-control {
+      border: 1px solid #e5e7eb;
+      border-radius: 10px;
+      padding: 10px 12px;
+      font-size: 0.92rem;
+      color: #111827;
+      background-color: #f9fafb;
+      transition: all 0.25s ease;
+    }
+
+    .search-bar .form-control:focus {
+      border-color: var(--accent-color);
+      box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.15);
+      background-color: #fff;
+    }
+
+    .btn-search {
+      background: var(--accent-color);
+      color: #fff;
+      border: none;
+      border-radius: 10px;
+      padding: 11px 26px;
+      font-weight: 600;
+      width: 100%;
+      transition: all 0.3s ease;
+      white-space: nowrap;
+    }
+
+    .btn-search:hover {
+      background: var(--accent-hover);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(16, 185, 129, 0.35);
+    }
+
+    /* Stats Row */
+    .stats-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 28px 48px;
+      padding-top: 14px;
+    }
+
+    .stat-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: rgba(255, 255, 255, 0.88);
+      font-size: 1rem;
+    }
+
+    .stat-item i {
+      color: var(--accent-color);
+      font-size: 1.35rem;
+    }
+
+    .stat-item strong {
+      color: #fff;
+      font-size: 1.15rem;
+    }
+
+    /*--------------------------------------------------------------
+    # Why Us / About Section
+    --------------------------------------------------------------*/
+    .image-block {
+      position: relative;
+      border-radius: 20px;
+      overflow: visible;
+    }
+
+    .image-block img {
+      border-radius: 20px;
+      box-shadow: 0 20px 50px rgba(17, 24, 39, 0.12);
+      width: 100%;
+      object-fit: cover;
+      aspect-ratio: 4/5;
+      transition: transform 0.5s ease;
+    }
+
+    .image-block:hover img {
+      transform: scale(1.02);
+    }
+
+    .experience-tag {
+      position: absolute;
+      bottom: 24px;
+      right: -18px;
+      background: var(--surface-color);
+      padding: 16px 22px;
+      border-radius: 16px;
+      box-shadow: 0 15px 35px rgba(0, 0, 0, 0.14);
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      border-left: 4px solid var(--accent-color);
+    }
+
+    .experience-tag i {
+      font-size: 2rem;
+      color: var(--accent-color);
+    }
+
+    .experience-tag strong {
+      display: block;
+      font-size: 1.25rem;
+      color: var(--heading-color);
+      line-height: 1.1;
+    }
+
+    .experience-tag span {
+      font-size: 0.82rem;
+      color: #6b7280;
+    }
+
+    @media (max-width: 991px) {
+      .experience-tag {
+        right: 16px;
+      }
+    }
+
+    .label-tag,
+    .label-tag-center {
+      display: inline-block;
+      background: rgba(16, 185, 129, 0.12);
+      color: var(--accent-hover);
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      padding: 6px 14px;
+      border-radius: 50px;
+      margin-bottom: 14px;
+    }
+
+    .intro-content h3 {
+      font-size: 2.1rem;
+      font-weight: 800;
+      margin-bottom: 18px;
+      line-height: 1.25;
+    }
+
+    .intro-content p {
+      color: #4b5563;
+      line-height: 1.75;
+    }
+
+    .highlight-points {
+      margin: 24px 0;
+    }
+
+    .point-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 500;
+      color: var(--heading-color);
+      padding: 10px 14px;
+      background: var(--surface-color);
+      border-radius: 12px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.03);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .point-item:hover {
+      transform: translateX(4px);
+      box-shadow: 0 6px 18px rgba(16, 185, 129, 0.12);
+    }
+
+    .point-item i {
+      color: var(--accent-color);
+      font-size: 1.2rem;
+    }
+
+    .review-strip {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      background: var(--surface-color);
+      padding: 14px 20px;
+      border-radius: 14px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+      max-width: fit-content;
+    }
+
+    .review-strip img {
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid var(--accent-color);
+    }
+
+    .review-info .stars {
+      color: #f59e0b;
+      font-size: 0.9rem;
+    }
+
+    .review-info .stars span {
+      color: var(--heading-color);
+      font-weight: 700;
+      margin-left: 6px;
+    }
+
+    .review-info p {
+      margin: 2px 0 0;
+      font-size: 0.88rem;
+      font-style: italic;
+      color: #6b7280;
+    }
+
+    /* Differentiators */
+    .differentiators-area {
+      margin-top: 85px;
+    }
+
+    .diff-header {
+      margin-bottom: 42px;
+    }
+
+    .diff-header h3 {
+      font-size: 2rem;
+      font-weight: 800;
+    }
+
+    .diff-card {
+      background: var(--surface-color);
+      padding: 32px;
+      border-radius: 18px;
+      display: flex;
+      gap: 20px;
+      align-items: flex-start;
+      box-shadow: 0 8px 28px rgba(17, 24, 39, 0.05);
+      border: 1px solid rgba(17, 24, 39, 0.04);
+      transition: all 0.35s ease;
+      height: 100%;
+    }
+
+    .diff-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 20px 40px rgba(16, 185, 129, 0.12);
+      border-color: rgba(16, 185, 129, 0.3);
+    }
+
+    .diff-icon {
+      flex-shrink: 0;
+      width: 60px;
+      height: 60px;
+      border-radius: 14px;
+      background: rgba(16, 185, 129, 0.12);
+      color: var(--accent-color);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.6rem;
+      transition: all 0.35s ease;
+    }
+
+    .diff-card:hover .diff-icon {
+      background: var(--accent-color);
+      color: #ffffff;
+      transform: rotate(-6deg);
+    }
+
+    .diff-body h4 {
+      font-size: 1.25rem;
+      margin-bottom: 8px;
+    }
+
+    .diff-body p {
+      color: #6b7280;
+      margin-bottom: 0;
+      line-height: 1.6;
+    }
+
+    /*--------------------------------------------------------------
+    # Featured Destinations Section
+    --------------------------------------------------------------*/
+    .spot-card {
+      position: relative;
+      border-radius: 20px;
+      overflow: hidden;
+      height: 360px;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.1);
+      cursor: pointer;
+    }
+
+    .spot-card.spot-featured {
+      height: 410px;
+    }
+
+    .spot-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1);
+    }
+
+    .spot-card:hover img {
+      transform: scale(1.08);
+    }
+
+    .spot-gradient {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(3, 16, 19, 0.08) 0%, rgba(3, 16, 19, 0.88) 100%);
+    }
+
+    .spot-tags {
+      position: absolute;
+      top: 18px;
+      left: 18px;
+      display: flex;
+      gap: 8px;
+      z-index: 2;
+    }
+
+    .tag-pill {
+      background: rgba(255, 255, 255, 0.92);
+      color: #111827;
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      padding: 5px 12px;
+      border-radius: 50px;
+    }
+
+    .tag-pill.vibrant { background: var(--accent-color); color: #fff; }
+    .tag-pill.special { background: #f59e0b; color: #fff; }
+
+    .spot-details {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      padding: 26px;
+      color: #fff;
+      z-index: 2;
+      transform: translateY(6px);
+      transition: transform 0.35s ease;
+    }
+
+    .spot-card:hover .spot-details {
+      transform: translateY(0);
+    }
+
+    .trip-count {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.82rem;
+      color: #6ee7b7;
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+
+    .spot-details h3 {
+      color: #fff;
+      font-size: 1.5rem;
+      margin-bottom: 8px;
+    }
+
+    .spot-details p {
+      color: rgba(255, 255, 255, 0.85);
+      font-size: 0.92rem;
+      margin-bottom: 12px;
+      line-height: 1.5;
+    }
+
+    .discover-link {
+      color: #6ee7b7;
+      font-weight: 600;
+      font-size: 0.9rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .discover-link:hover {
+      color: #fff;
+      gap: 8px;
+    }
+
+    /* Help Banner */
+    .help-banner {
+      margin-top: 56px;
+      background: linear-gradient(135deg, #031013 0%, #06282e 100%);
+      color: #fff;
+      padding: 36px 40px;
+      border-radius: 22px;
+      box-shadow: 0 20px 45px rgba(3, 16, 19, 0.18);
+    }
+
+    .banner-icon {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      background: rgba(16, 185, 129, 0.18);
+      color: var(--accent-color);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.8rem;
+    }
+
+    .banner-text h4 { color: #fff; font-size: 1.4rem; margin-bottom: 6px; }
+    .banner-text p { color: rgba(255, 255, 255, 0.78); margin-bottom: 0; }
+
+    .banner-actions {
+      display: flex;
+      gap: 12px;
+      justify-content: flex-end;
+      flex-wrap: wrap;
+    }
+
+    .action-btn {
+      padding: 11px 22px;
+      border-radius: 50px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      transition: all 0.3s ease;
+    }
+
+    .action-btn.filled { background: var(--accent-color); color: #fff; border: none; }
+    .action-btn.filled:hover { background: var(--accent-hover); transform: translateY(-2px); color: #fff; }
+    .action-btn.outlined { border: 1px solid rgba(255, 255, 255, 0.35); color: #fff; }
+    .action-btn.outlined:hover { background: #fff; color: #031013; }
+
+    @media (max-width: 767px) {
+      .banner-actions { justify-content: flex-start; margin-top: 18px; }
+    }
+
+    /*--------------------------------------------------------------
+    # Featured Tours Section
+    --------------------------------------------------------------*/
+    .tour-card {
+      background: var(--surface-color);
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: 0 10px 30px rgba(17, 24, 39, 0.06);
+      border: 1px solid rgba(17, 24, 39, 0.05);
+      transition: all 0.35s ease;
+      height: 100%;
+    }
+
+    .tour-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 22px 45px rgba(16, 185, 129, 0.14);
+    }
+
+    .tour-img-wrap {
+      position: relative;
+      height: 100%;
+      min-height: 250px;
+      overflow: hidden;
+    }
+
+    .tour-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.55s ease;
+    }
+
+    .tour-card:hover .tour-img-wrap img { transform: scale(1.08); }
+
+    .tour-label {
+      position: absolute;
+      top: 14px;
+      left: 14px;
+      background: var(--accent-color);
+      color: #fff;
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      padding: 5px 12px;
+      border-radius: 50px;
+    }
+
+    .tour-label.hot { background: #ef4444; }
+    .tour-label.cultural { background: #6366f1; }
+    .tour-label.limited { background: #f59e0b; }
+    .tour-label.new { background: #0ea5e9; }
+
+    .tour-body {
+      padding: 24px 26px;
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+    }
+
+    .tour-price-tag {
+      font-size: 1.45rem;
+      font-weight: 800;
+      color: var(--accent-color);
+      font-family: var(--heading-font);
+      margin-bottom: 6px;
+    }
+
+    .tour-body h5 { font-size: 1.25rem; font-weight: 700; margin-bottom: 10px; }
+
+    .tour-meta-list {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 12px;
+      display: flex;
+      gap: 16px;
+      font-size: 0.85rem;
+      color: #6b7280;
+    }
+
+    .tour-meta-list i { color: var(--accent-color); margin-right: 4px; }
+    .tour-body p { font-size: 0.92rem; color: #4b5563; line-height: 1.6; flex-grow: 1; }
+
+    .tour-bottom {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-top: 14px;
+      border-top: 1px solid #f3f4f6;
+      margin-top: 10px;
+    }
+
+    .tour-stars { color: #f59e0b; font-size: 0.85rem; }
+    .tour-stars span { color: var(--heading-color); font-weight: 700; margin-left: 4px; }
+
+    .book-link {
+      font-weight: 600;
+      font-size: 0.88rem;
+      color: var(--heading-color);
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      cursor: pointer;
+    }
+
+    .book-link:hover { color: var(--accent-color); gap: 8px; }
+
+    /*--------------------------------------------------------------
+    # Testimonials Section
+    --------------------------------------------------------------*/
+    .testimonial-card {
+      background: var(--surface-color);
+      padding: 32px;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(17, 24, 39, 0.05);
+      border: 1px solid rgba(17, 24, 39, 0.05);
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      transition: all 0.35s ease;
+    }
+
+    .testimonial-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 20px 42px rgba(16, 185, 129, 0.12);
+      border-color: rgba(16, 185, 129, 0.25);
+    }
+
+    .testimonial-card .quote-icon {
+      font-size: 2rem;
+      color: rgba(16, 185, 129, 0.28);
+      line-height: 1;
+      margin-bottom: 12px;
+    }
+
+    .testimonial-card .stars {
+      color: #f59e0b;
+      font-size: 0.9rem;
+      margin-bottom: 14px;
+    }
+
+    .testimonial-card p {
+      color: #4b5563;
+      font-style: italic;
+      line-height: 1.7;
+      flex-grow: 1;
+    }
+
+    .testimonial-author {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-top: 20px;
+      padding-top: 16px;
+      border-top: 1px solid #f3f4f6;
+    }
+
+    .testimonial-author img {
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid var(--accent-color);
+    }
+
+    .testimonial-author h6 {
+      margin: 0;
+      font-size: 1rem;
+      font-weight: 700;
+    }
+
+    .testimonial-author span {
+      font-size: 0.82rem;
+      color: #6b7280;
+    }
+
+    /*--------------------------------------------------------------
+    # FAQs Section
+    --------------------------------------------------------------*/
+    .faq-accordion .accordion-item {
+      border: 1px solid #e5e7eb;
+      border-radius: 14px !important;
+      margin-bottom: 14px;
+      overflow: hidden;
+      background: var(--surface-color);
+      box-shadow: 0 4px 16px rgba(17, 24, 39, 0.03);
+    }
+
+    .faq-accordion .accordion-button {
+      font-family: var(--heading-font);
+      font-weight: 700;
+      font-size: 1.05rem;
+      color: var(--heading-color);
+      background-color: var(--surface-color);
+      padding: 20px 24px;
+      box-shadow: none;
+    }
+
+    .faq-accordion .accordion-button:not(.collapsed) {
+      color: var(--accent-hover);
+      background-color: rgba(16, 185, 129, 0.06);
+    }
+
+    .faq-accordion .accordion-button:focus {
+      box-shadow: none;
+    }
+
+    .faq-accordion .accordion-body {
+      color: #4b5563;
+      line-height: 1.7;
+      padding: 18px 24px 22px;
+    }
+
+    /*--------------------------------------------------------------
+    # Contact Us Section
+    --------------------------------------------------------------*/
+    .contact-info-card {
+      background: var(--surface-color);
+      padding: 26px;
+      border-radius: 16px;
+      display: flex;
+      align-items: flex-start;
+      gap: 18px;
+      box-shadow: 0 8px 26px rgba(17, 24, 39, 0.05);
+      border: 1px solid rgba(17, 24, 39, 0.04);
+      margin-bottom: 20px;
+      transition: transform 0.3s ease, border-color 0.3s ease;
+    }
+
+    .contact-info-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(16, 185, 129, 0.3);
+    }
+
+    .contact-info-card .icon-box {
+      width: 52px;
+      height: 52px;
+      border-radius: 12px;
+      background: rgba(16, 185, 129, 0.12);
+      color: var(--accent-color);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.4rem;
+      flex-shrink: 0;
+    }
+
+    .contact-form-wrap {
+      background: var(--surface-color);
+      padding: 36px;
+      border-radius: 20px;
+      box-shadow: 0 12px 35px rgba(17, 24, 39, 0.06);
+      border: 1px solid rgba(17, 24, 39, 0.05);
+    }
+
+    .contact-form-wrap .form-control,
+    .modal .form-control,
+    .modal .form-select {
+      border: 1px solid #e5e7eb;
+      border-radius: 10px;
+      padding: 11px 14px;
+      background-color: #f9fafb;
+      transition: all 0.25s ease;
+    }
+
+    .contact-form-wrap .form-control:focus,
+    .modal .form-control:focus,
+    .modal .form-select:focus {
+      border-color: var(--accent-color);
+      box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.15);
+      background-color: #fff;
+    }
+
+    /*--------------------------------------------------------------
+    # Booking Modal
+    --------------------------------------------------------------*/
+    .modal-content {
+      border: none;
+      border-radius: 22px;
+      overflow: hidden;
+      box-shadow: 0 25px 60px rgba(3, 16, 19, 0.35);
+    }
+
+    .modal-header-custom {
+      background: linear-gradient(135deg, #031013 0%, #063036 100%);
+      color: #fff;
+      padding: 24px 28px;
+      border-bottom: none;
+    }
+
+    .modal-header-custom .modal-title {
+      color: #fff;
+      font-weight: 800;
+    }
+
+    .modal-header-custom .btn-close {
+      filter: invert(1) grayscale(100%) brightness(200%);
+    }
+
+    /*--------------------------------------------------------------
+    # Footer
+    --------------------------------------------------------------*/
+    .footer {
+      background: #031013;
+      color: rgba(255, 255, 255, 0.78);
+      padding: 70px 0 30px;
+    }
+
+    .footer h4, .footer .sitename { color: #fff; }
+    .footer .sitename { font-size: 1.7rem; font-weight: 800; margin-bottom: 14px; display: inline-block; }
+    .footer .sitename span { color: var(--accent-color); }
+    .footer ul { list-style: none; padding: 0; margin: 0; }
+    .footer ul li { margin-bottom: 10px; }
+    .footer ul a { color: rgba(255, 255, 255, 0.72); font-size: 0.92rem; }
+    .footer ul a:hover { color: var(--accent-color); padding-left: 4px; }
+
+    .social-links a {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.08);
+      color: #fff;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-right: 8px;
+      transition: all 0.3s ease;
+    }
+
+    .social-links a:hover { background: var(--accent-color); transform: translateY(-3px); }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      margin-top: 48px;
+      padding-top: 24px;
+      font-size: 0.88rem;
+      color: rgba(255, 255, 255, 0.55);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header id="header" class="header d-flex align-items-center fixed-top">
+    <div class="header-container container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
+      <a href="#travel-hero" class="logo d-flex align-items-center me-auto me-xl-0">
+        <h1 class="sitename">Nomadica<span>.</span></h1>
+      </a>
+
+      <nav id="navmenu" class="navmenu" aria-label="Main Navigation">
+        <ul>
+          <li><a href="#travel-hero" class="nav-link-item active">Home</a></li>
+          <li><a href="#why-us" class="nav-link-item">About</a></li>
+          <li><a href="#featured-destinations" class="nav-link-item">Destinations</a></li>
+          <li><a href="#featured-tours" class="nav-link-item">Tours</a></li>
+          <li><a href="#testimonials" class="nav-link-item">Testimonials</a></li>
+          <li><a href="#faq" class="nav-link-item">FAQs</a></li>
+          <li><a href="#contact" class="nav-link-item">Contact</a></li>
+          <!-- Mobile-only Get Started Button inside Toggle Menu -->
+          <li class="mobile-cta-item d-xl-none">
+            <button type="button" class="btn-getstarted open-booking-btn" data-bs-toggle="modal" data-bs-target="#bookingModal">
+              Get Started
+            </button>
+          </li>
+        </ul>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list" aria-label="Toggle Menu" role="button" tabindex="0"></i>
+      </nav>
+
+      <!-- Desktop-only Get Started Button -->
+      <button type="button" class="btn-getstarted d-none d-xl-inline-block" data-bs-toggle="modal" data-bs-target="#bookingModal">
+        Get Started
+      </button>
+    </div>
+  </header>
+
+  <main class="main">
+
+    <!-- Travel Hero Section -->
+    <section id="travel-hero" class="travel-hero section dark-background">
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row justify-content-center text-center">
+          <div class="col-lg-9">
+            <div class="hero-content" data-aos="zoom-in" data-aos-delay="200">
+              <span class="badge-tag"><i class="bi bi-compass"></i> Curated Expeditions Worldwide</span>
+              <h1>Journey Beyond<br><span class="typed-text" id="typed"></span></h1>
+              <p>Handcrafted luxury itineraries designed by local experts. From emerald alpine lakes to hidden Mediterranean coves, every detail is seamlessly arranged for unforgettable moments.</p>
+              <div class="d-flex flex-wrap justify-content-center gap-3 mt-4">
+                <a href="#featured-destinations" class="btn-explore"><i class="bi bi-arrow-right-circle me-2"></i>Begin Your Trip</a>
+                <a href="#featured-tours" class="btn-browse">Browse Packages</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="row justify-content-center mt-5">
+          <div class="col-xl-10 col-lg-12">
+            <div class="search-bar" data-aos="fade-up" data-aos-delay="300">
+              <form id="tourSearchForm">
+                <div class="row g-3 align-items-end">
+                  <div class="col-lg col-md-6">
+                    <label for="destination">Destination</label>
+                    <div class="input-icon">
+                      <i class="bi bi-geo-alt"></i>
+                      <input type="text" name="destination" id="destination" class="form-control" placeholder="Where to?" required />
+                    </div>
+                  </div>
+                  <div class="col-lg col-md-6">
+                    <label for="check-in">Arrival Date</label>
+                    <div class="input-icon">
+                      <i class="bi bi-calendar-event"></i>
+                      <input type="date" name="checkin" id="check-in" class="form-control" required />
+                    </div>
+                  </div>
+                  <div class="col-lg col-md-6">
+                    <label for="check-out">Departure Date</label>
+                    <div class="input-icon">
+                      <i class="bi bi-calendar-check"></i>
+                      <input type="date" name="checkout" id="check-out" class="form-control" required />
+                    </div>
+                  </div>
+                  <div class="col-lg-auto col-md-3 col-6">
+                    <label for="adults">Adults</label>
+                    <input type="number" name="adults" id="adults" class="form-control" min="1" max="20" value="2" required />
+                  </div>
+                  <div class="col-lg-auto col-md-3 col-6">
+                    <label for="children">Children</label>
+                    <input type="number" name="children" id="children" class="form-control" min="0" max="20" value="0" />
+                  </div>
+                  <div class="col-lg-auto col-md-12">
+                    <button type="submit" class="btn-search"><i class="bi bi-search me-2"></i>Find Tours</button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+
+        <div class="row justify-content-center mt-4">
+          <div class="col-xl-10 col-lg-12">
+            <div class="stats-row" data-aos="fade-up" data-aos-delay="400">
+              <div class="stat-item"><i class="bi bi-geo-alt-fill"></i><span><strong>120+</strong> Destinations</span></div>
+              <div class="stat-item"><i class="bi bi-people-fill"></i><span><strong>45K+</strong> Travelers</span></div>
+              <div class="stat-item"><i class="bi bi-star-fill"></i><span><strong>4.9</strong> Rating</span></div>
+              <div class="stat-item"><i class="bi bi-award-fill"></i><span><strong>15+</strong> Awards</span></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Why Us Section -->
+    <section id="why-us" class="why-us section light-background">
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row g-5 align-items-center intro-area">
+          <div class="col-lg-5" data-aos="fade-right" data-aos-delay="200">
+            <div class="image-block">
+              <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=900&q=80" alt="Scenic mountain lake destination" class="img-fluid" loading="lazy" />
+              <div class="experience-tag">
+                <i class="bi bi-trophy-fill"></i>
+                <div>
+                  <strong>15+ Years</strong>
+                  <span>Industry Excellence</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-7" data-aos="fade-left" data-aos-delay="300">
+            <div class="intro-content">
+              <span class="label-tag">About Us</span>
+              <h3>Crafting Memorable Adventures Around the Globe</h3>
+              <p>We believe travel should be transformative, effortless, and deeply personal. Since 2011, Nomadica has paired seasoned explorers with handpicked boutique stays, private local guides, and carbon-balanced routes across six continents.</p>
+              <p>Whether you are dreaming of watching the northern lights from a glass igloo or sailing past dramatic coastal cliffs, our specialists handle every logistical detail from door to door.</p>
+
+              <div class="highlight-points">
+                <div class="row g-3">
+                  <div class="col-sm-6">
+                    <div class="point-item"><i class="bi bi-check2-square"></i><span>Seasoned travel specialists worldwide</span></div>
+                  </div>
+                  <div class="col-sm-6">
+                    <div class="point-item"><i class="bi bi-check2-square"></i><span>Tailored plans for every adventure</span></div>
+                  </div>
+                  <div class="col-sm-6">
+                    <div class="point-item"><i class="bi bi-check2-square"></i><span>Round-the-clock traveler assistance</span></div>
+                  </div>
+                  <div class="col-sm-6">
+                    <div class="point-item"><i class="bi bi-check2-square"></i><span>Best price guarantee on all packages</span></div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="review-strip">
+                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=80" alt="Verified Traveler" class="img-fluid" loading="lazy" />
+                <div class="review-info">
+                  <div class="stars">
+                    <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                    <span>4.9/5</span>
+                  </div>
+                  <p>"The most seamless and inspiring trip we've ever taken!"</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Differentiators -->
+        <div class="differentiators-area" data-aos="fade-up" data-aos-delay="200">
+          <div class="diff-header text-center">
+            <span class="label-tag-center">Why Choose Us</span>
+            <h3>The Advantages We Bring</h3>
+            <p class="text-muted">Elevated service standards designed to make every journey effortless.</p>
+          </div>
+
+          <div class="row g-4">
+            <div class="col-lg-6 col-md-6" data-aos="fade-up" data-aos-delay="250">
+              <div class="diff-card">
+                <div class="diff-icon"><i class="bi bi-compass"></i></div>
+                <div class="diff-body">
+                  <h4>Guided Exploration</h4>
+                  <p>Connect with historians, naturalists, and culinary hosts who unlock authentic stories beyond standard tourist trails.</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-6 col-md-6" data-aos="fade-up" data-aos-delay="300">
+              <div class="diff-card">
+                <div class="diff-icon"><i class="bi bi-heart-fill"></i></div>
+                <div class="diff-body">
+                  <h4>Tailored Attention</h4>
+                  <p>Every itinerary is shaped around your pace, interests, and comfort level—no rigid group schedules or hidden compromises.</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-6 col-md-6" data-aos="fade-up" data-aos-delay="350">
+              <div class="diff-card">
+                <div class="diff-icon"><i class="bi bi-lightning-charge-fill"></i></div>
+                <div class="diff-body">
+                  <h4>Seamless Reservations</h4>
+                  <p>From private airport transfers to flexible rebooking protection, we coordinate flights, stays, and experiences under one roof.</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-6 col-md-6" data-aos="fade-up" data-aos-delay="400">
+              <div class="diff-card">
+                <div class="diff-icon"><i class="bi bi-globe-americas"></i></div>
+                <div class="diff-body">
+                  <h4>Sustainable Impact</h4>
+                  <p>We partner with locally owned eco-lodges and offset travel emissions so your adventures preserve the places you love.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Featured Destinations Section -->
+    <section id="featured-destinations" class="featured-destinations section">
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Featured Destinations</h2>
+        <p>Handpicked corners of the globe celebrated for dramatic landscapes, rich heritage, and unforgettable hospitality.</p>
+      </div>
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <div class="row g-4">
+
+          <div class="col-lg-8 col-md-7" data-aos="zoom-in" data-aos-delay="150">
+            <div class="spot-card spot-featured">
+              <img src="https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=1200&q=80" alt="Amalfi Coast, Italy" class="img-fluid" loading="lazy" />
+              <div class="spot-gradient"></div>
+              <div class="spot-tags"><span class="tag-pill">Trending</span><span class="tag-pill vibrant">Scenic</span></div>
+              <div class="spot-details">
+                <span class="trip-count"><i class="bi bi-compass"></i> 14 Expeditions</span>
+                <h3>Amalfi Coast, Italy</h3>
+                <p>Wander along dramatic coastal cliffs adorned with colorful villages and the sparkling Mediterranean below.</p>
+                <a href="#featured-tours" class="discover-link">Discover More <i class="bi bi-chevron-right"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-5" data-aos="zoom-in" data-aos-delay="250">
+            <div class="spot-card spot-featured">
+              <img src="https://images.unsplash.com/photo-1531761535209-180857e963b9?auto=format&fit=crop&w=900&q=80" alt="Patagonia, Argentina" class="img-fluid" loading="lazy" />
+              <div class="spot-gradient"></div>
+              <div class="spot-tags"><span class="tag-pill special">Top Rated</span></div>
+              <div class="spot-details">
+                <span class="trip-count"><i class="bi bi-compass"></i> 21 Expeditions</span>
+                <h3>Patagonia, Argentina</h3>
+                <p>Venture into untamed wilderness where glaciers meet turquoise lakes beneath towering granite peaks.</p>
+                <a href="#featured-tours" class="discover-link">Discover More <i class="bi bi-chevron-right"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-5" data-aos="fade-up" data-aos-delay="200">
+            <div class="spot-card">
+              <img src="https://images.unsplash.com/photo-1539020140153-e479b8c22e70?auto=format&fit=crop&w=900&q=80" alt="Marrakech, Morocco" class="img-fluid" loading="lazy" />
+              <div class="spot-gradient"></div>
+              <div class="spot-tags"><span class="tag-pill">Heritage</span></div>
+              <div class="spot-details">
+                <span class="trip-count"><i class="bi bi-compass"></i> 9 Expeditions</span>
+                <h3>Marrakech, Morocco</h3>
+                <p>Lose yourself in vibrant souks, ornate palaces, and the intoxicating aromas of North African cuisine.</p>
+                <a href="#featured-tours" class="discover-link">Discover More <i class="bi bi-chevron-right"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-8 col-md-7" data-aos="fade-up" data-aos-delay="300">
+            <div class="spot-card">
+              <img src="https://images.unsplash.com/photo-1507699622108-4be3abd695ad?auto=format&fit=crop&w=1200&q=80" alt="Queenstown, New Zealand" class="img-fluid" loading="lazy" />
+              <div class="spot-gradient"></div>
+              <div class="spot-tags"><span class="tag-pill vibrant">Exclusive</span><span class="tag-pill">Adventure</span></div>
+              <div class="spot-details">
+                <span class="trip-count"><i class="bi bi-compass"></i> 5 Expeditions</span>
+                <h3>Queenstown, New Zealand</h3>
+                <p>Embrace thrilling adventures surrounded by majestic fjords and snow-capped mountain ranges.</p>
+                <a href="#featured-tours" class="discover-link">Discover More <i class="bi bi-chevron-right"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6 col-md-6" data-aos="fade-up" data-aos-delay="250">
+            <div class="spot-card">
+              <img src="https://images.unsplash.com/photo-1552465011-b4e21bf6e79a?auto=format&fit=crop&w=1000&q=80" alt="Phuket, Thailand" class="img-fluid" loading="lazy" />
+              <div class="spot-gradient"></div>
+              <div class="spot-tags"><span class="tag-pill">Tropical</span><span class="tag-pill special">Featured</span></div>
+              <div class="spot-details">
+                <span class="trip-count"><i class="bi bi-compass"></i> 17 Expeditions</span>
+                <h3>Phuket, Thailand</h3>
+                <p>Relax on powdery white beaches while exploring ancient Buddhist temples and lush tropical forests.</p>
+                <a href="#featured-tours" class="discover-link">Discover More <i class="bi bi-chevron-right"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6 col-md-6" data-aos="fade-up" data-aos-delay="350">
+            <div class="spot-card">
+              <img src="https://images.unsplash.com/photo-1503614472-8c93d56e92ce?auto=format&fit=crop&w=1000&q=80" alt="Banff, Canada" class="img-fluid" loading="lazy" />
+              <div class="spot-gradient"></div>
+              <div class="spot-tags"><span class="tag-pill">Serene</span><span class="tag-pill vibrant">Must Visit</span></div>
+              <div class="spot-details">
+                <span class="trip-count"><i class="bi bi-compass"></i> 11 Expeditions</span>
+                <h3>Banff, Canada</h3>
+                <p>Discover emerald lakes and pristine wilderness nestled in the heart of the Canadian Rockies.</p>
+                <a href="#featured-tours" class="discover-link">Discover More <i class="bi bi-chevron-right"></i></a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Help Banner -->
+        <div class="help-banner" data-aos="fade-up" data-aos-delay="400">
+          <div class="row align-items-center">
+            <div class="col-lg-1 col-md-2 d-none d-md-flex justify-content-center">
+              <div class="banner-icon"><i class="bi bi-globe-americas"></i></div>
+            </div>
+            <div class="col-lg-7 col-md-5">
+              <div class="banner-text">
+                <h4>Looking for Your Perfect Getaway?</h4>
+                <p>Let our seasoned travel advisors craft a personalized itinerary tailored to your dreams and budget.</p>
+              </div>
+            </div>
+            <div class="col-lg-4 col-md-5 text-md-end">
+              <div class="banner-actions">
+                <button type="button" class="action-btn filled" data-bs-toggle="modal" data-bs-target="#bookingModal">Book Now</button>
+                <a href="#contact" class="action-btn outlined">Speak with Us</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Featured Tours Section -->
+    <section id="featured-tours" class="featured-tours section light-background">
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Featured Tours</h2>
+        <p>All-inclusive small-group and private journeys curated for seamless discovery.</p>
+      </div>
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <div class="row g-4">
+
+          <div class="col-lg-6" data-aos="fade-right" data-aos-delay="150">
+            <div class="tour-card">
+              <div class="row g-0 h-100">
+                <div class="col-md-5">
+                  <div class="tour-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1530122037265-a5f1f91d3b99?auto=format&fit=crop&w=700&q=80" alt="Swiss Alps Expedition" class="img-fluid" loading="lazy" />
+                    <span class="tour-label">Top Rated</span>
+                  </div>
+                </div>
+                <div class="col-md-7">
+                  <div class="tour-body">
+                    <div class="tour-price-tag">$3,290</div>
+                    <h5>Summit Peak Expedition</h5>
+                    <ul class="tour-meta-list">
+                      <li><i class="bi bi-clock"></i> 7 Days</li>
+                      <li><i class="bi bi-pin-map"></i> Switzerland</li>
+                    </ul>
+                    <p>Ride scenic alpine rail routes, hike panoramic ridges above Zermatt, and unwind in boutique mountain chalets.</p>
+                    <div class="tour-bottom">
+                      <div class="tour-stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i><span>4.7</span></div>
+                      <a class="book-link" data-tour="Summit Peak Expedition (Switzerland)" data-bs-toggle="modal" data-bs-target="#bookingModal">Book Tour <i class="bi bi-arrow-right"></i></a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6" data-aos="fade-left" data-aos-delay="200">
+            <div class="tour-card">
+              <div class="row g-0 h-100">
+                <div class="col-md-5">
+                  <div class="tour-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?auto=format&fit=crop&w=700&q=80" alt="Tropical Shoreline Escape" class="img-fluid" loading="lazy" />
+                    <span class="tour-label hot">Hot Deal</span>
+                  </div>
+                </div>
+                <div class="col-md-7">
+                  <div class="tour-body">
+                    <div class="tour-price-tag">$1,850</div>
+                    <h5>Tropical Shoreline Escape</h5>
+                    <ul class="tour-meta-list">
+                      <li><i class="bi bi-clock"></i> 6 Days</li>
+                      <li><i class="bi bi-pin-map"></i> Philippines</li>
+                    </ul>
+                    <p>Island-hop through limestone lagoons in Palawan with private boat charters, coral reef snorkeling, and beachfront dining.</p>
+                    <div class="tour-bottom">
+                      <div class="tour-stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><span>4.9</span></div>
+                      <a class="book-link" data-tour="Tropical Shoreline Escape (Philippines)" data-bs-toggle="modal" data-bs-target="#bookingModal">Book Tour <i class="bi bi-arrow-right"></i></a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6" data-aos="fade-right" data-aos-delay="150">
+            <div class="tour-card">
+              <div class="row g-0 h-100">
+                <div class="col-md-5">
+                  <div class="tour-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=700&q=80" alt="Heritage Temple Discovery" class="img-fluid" loading="lazy" />
+                    <span class="tour-label cultural">Cultural</span>
+                  </div>
+                </div>
+                <div class="col-md-7">
+                  <div class="tour-body">
+                    <div class="tour-price-tag">$2,640</div>
+                    <h5>Heritage Temple Discovery</h5>
+                    <ul class="tour-meta-list">
+                      <li><i class="bi bi-clock"></i> 9 Days</li>
+                      <li><i class="bi bi-pin-map"></i> Cambodia</li>
+                    </ul>
+                    <p>Watch sunrise over Angkor Wat with an archaeologist guide and explore floating villages and tranquil jungle sanctuaries.</p>
+                    <div class="tour-bottom">
+                      <div class="tour-stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star"></i><span>4.5</span></div>
+                      <a class="book-link" data-tour="Heritage Temple Discovery (Cambodia)" data-bs-toggle="modal" data-bs-target="#bookingModal">Book Tour <i class="bi bi-arrow-right"></i></a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6" data-aos="fade-left" data-aos-delay="200">
+            <div class="tour-card">
+              <div class="row g-0 h-100">
+                <div class="col-md-5">
+                  <div class="tour-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=700&q=80" alt="Savanna Wildlife Voyage" class="img-fluid" loading="lazy" />
+                    <span class="tour-label limited">Limited</span>
+                  </div>
+                </div>
+                <div class="col-md-7">
+                  <div class="tour-body">
+                    <div class="tour-price-tag">$4,120</div>
+                    <h5>Savanna Wildlife Voyage</h5>
+                    <ul class="tour-meta-list">
+                      <li><i class="bi bi-clock"></i> 12 Days</li>
+                      <li><i class="bi bi-pin-map"></i> Kenya</li>
+                    </ul>
+                    <p>Track the Great Migration from luxury tented camps in the Maasai Mara with veteran trackers and sunrise bush breakfasts.</p>
+                    <div class="tour-bottom">
+                      <div class="tour-stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><span>4.8</span></div>
+                      <a class="book-link" data-tour="Savanna Wildlife Voyage (Kenya)" data-bs-toggle="modal" data-bs-target="#bookingModal">Book Tour <i class="bi bi-arrow-right"></i></a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6" data-aos="fade-right" data-aos-delay="150">
+            <div class="tour-card">
+              <div class="row g-0 h-100">
+                <div class="col-md-5">
+                  <div class="tour-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1483347756197-71ef80e95f73?auto=format&fit=crop&w=700&q=80" alt="Aurora Borealis Adventure" class="img-fluid" loading="lazy" />
+                    <span class="tour-label new">New Tour</span>
+                  </div>
+                </div>
+                <div class="col-md-7">
+                  <div class="tour-body">
+                    <div class="tour-price-tag">$3,750</div>
+                    <h5>Aurora Borealis Adventure</h5>
+                    <ul class="tour-meta-list">
+                      <li><i class="bi bi-clock"></i> 8 Days</li>
+                      <li><i class="bi bi-pin-map"></i> Norway</li>
+                    </ul>
+                    <p>Chase dancing emerald skies above Tromsø, cruise silent Arctic fjords, and relax in coastal cedar saunas.</p>
+                    <div class="tour-bottom">
+                      <div class="tour-stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><span>4.9</span></div>
+                      <a class="book-link" data-tour="Aurora Borealis Adventure (Norway)" data-bs-toggle="modal" data-bs-target="#bookingModal">Book Tour <i class="bi bi-arrow-right"></i></a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6" data-aos="fade-left" data-aos-delay="200">
+            <div class="tour-card">
+              <div class="row g-0 h-100">
+                <div class="col-md-5">
+                  <div class="tour-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=700&q=80" alt="Kyoto Cultural Immersion" class="img-fluid" loading="lazy" />
+                    <span class="tour-label cultural">Cultural</span>
+                  </div>
+                </div>
+                <div class="col-md-7">
+                  <div class="tour-body">
+                    <div class="tour-price-tag">$3,480</div>
+                    <h5>Kyoto & Bamboo Trail</h5>
+                    <ul class="tour-meta-list">
+                      <li><i class="bi bi-clock"></i> 10 Days</li>
+                      <li><i class="bi bi-pin-map"></i> Japan</li>
+                    </ul>
+                    <p>Experience private tea ceremonies, serene ryokan stays, lantern-lit alleys, and seasonal kaiseki cuisine.</p>
+                    <div class="tour-bottom">
+                      <div class="tour-stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><span>4.9</span></div>
+                      <a class="book-link" data-tour="Kyoto & Bamboo Trail (Japan)" data-bs-toggle="modal" data-bs-target="#bookingModal">Book Tour <i class="bi bi-arrow-right"></i></a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials section">
+      <div class="container section-title" data-aos="fade-up">
+        <h2>What Travelers Say</h2>
+        <p>Stories from adventurers who trusted Nomadica to craft their dream journeys.</p>
+      </div>
+
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+            <div class="testimonial-card">
+              <div class="quote-icon"><i class="bi bi-quote"></i></div>
+              <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+              <p>"Every transfer, boutique hotel, and private excursion in Kyoto was flawless. Our local guide felt like an old friend showing us hidden gems we never would have found alone."</p>
+              <div class="testimonial-author">
+                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=160&q=80" alt="Marcus Lindqvist" loading="lazy" />
+                <div>
+                  <h6>Marcus Lindqvist</h6>
+                  <span>Kyoto & Bamboo Trail</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+            <div class="testimonial-card">
+              <div class="quote-icon"><i class="bi bi-quote"></i></div>
+              <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+              <p>"Watching the Northern Lights in Tromsø from our fjord cabin exceeded every expectation. Nomadica's 24/7 concierge even helped us rebook an excursion effortlessly."</p>
+              <div class="testimonial-author">
+                <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=160&q=80" alt="Elena Novak" loading="lazy" />
+                <div>
+                  <h6>Elena Novak</h6>
+                  <span>Aurora Borealis Adventure</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+            <div class="testimonial-card">
+              <div class="quote-icon"><i class="bi bi-quote"></i></div>
+              <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+              <p>"Our honeymoon along the Amalfi Coast was pure magic. Private sunset sailing, cliffside dining, and zero stress from booking to returning home."</p>
+              <div class="testimonial-author">
+                <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=160&q=80" alt="David & Sarah Chen" loading="lazy" />
+                <div>
+                  <h6>David & Sarah Chen</h6>
+                  <span>Amalfi Coast Escape</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQs Section -->
+    <section id="faq" class="faq section light-background">
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Frequently Asked Questions</h2>
+        <p>Everything you need to know before booking your next adventure with Nomadica.</p>
+      </div>
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <div class="row justify-content-center">
+          <div class="col-lg-8">
+            <div class="accordion faq-accordion" id="faqAccordion">
+
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1" aria-expanded="true" aria-controls="faq1">
+                    What is included in a Nomadica tour package?
+                  </button>
+                </h2>
+                <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                  <div class="accordion-body">
+                    All packages include boutique or luxury accommodations, private airport transfers, daily breakfast, expert local guides, curated excursions, and 24/7 concierge support throughout your journey.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2" aria-expanded="false" aria-controls="faq2">
+                    Can I customize an existing itinerary?
+                  </button>
+                </h2>
+                <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                  <div class="accordion-body">
+                    Absolutely! Every tour can be tailored to your preferred travel dates, pace, hotel tier, and special interests. Simply note your preferences in our booking form or contact our advisors.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3" aria-expanded="false" aria-controls="faq3">
+                    What is your cancellation and rebooking policy?
+                  </button>
+                </h2>
+                <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                  <div class="accordion-body">
+                    Enjoy complimentary date changes up to 30 days prior to departure and full refunds on cancellations made 45+ days before your trip begins. Optional travel protection is also available.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4" aria-expanded="false" aria-controls="faq4">
+                    Do you help with visas and travel insurance?
+                  </button>
+                </h2>
+                <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                  <div class="accordion-body">
+                    Yes. Once booked, your dedicated travel specialist provides a complete destination checklist including visa guidance, health recommendations, and comprehensive insurance options.
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Us Section -->
+    <section id="contact" class="contact section">
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Contact Us</h2>
+        <p>Have a question or ready to plan a bespoke escape? Our advisors respond within 24 hours.</p>
+      </div>
+
+      <div class="container">
+        <div class="row g-4 align-items-stretch">
+          <div class="col-lg-5" data-aos="fade-right" data-aos-delay="100">
+            <div class="contact-info-card">
+              <div class="icon-box"><i class="bi bi-geo-alt-fill"></i></div>
+              <div>
+                <h5 class="mb-1">Visit Our Studio</h5>
+                <p class="text-muted mb-0">A108 Adam Street <br>New York, NY 535022</p>
+              </div>
+            </div>
+            <div class="contact-info-card">
+              <div class="icon-box"><i class="bi bi-envelope-fill"></i></div>
+              <div>
+                <h5 class="mb-1">Email Us</h5>
+                <p class="text-muted mb-0">hello@nomadicatravel.example<br>concierge@nomadicatravel.example</p>
+              </div>
+            </div>
+            <div class="contact-info-card mb-0">
+              <div class="icon-box"><i class="bi bi-telephone-fill"></i></div>
+              <div>
+                <h5 class="mb-1">Call Us</h5>
+                <p class="text-muted mb-0">+1 (555) 234-5678<br>Mon – Sun, 24/7 Traveler Support</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-7" data-aos="fade-left" data-aos-delay="200">
+            <div class="contact-form-wrap h-100">
+              <form id="contactForm">
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label for="contactName" class="form-label fw-semibold small">Your Name</label>
+                    <input type="text" class="form-control" id="contactName" placeholder="Alex Rivera" required />
+                  </div>
+                  <div class="col-md-6">
+                    <label for="contactEmail" class="form-label fw-semibold small">Email Address</label>
+                    <input type="email" class="form-control" id="contactEmail" placeholder="alex@example.com" required />
+                  </div>
+                  <div class="col-12">
+                    <label for="contactSubject" class="form-label fw-semibold small">Subject</label>
+                    <input type="text" class="form-control" id="contactSubject" placeholder="Custom itinerary inquiry" required />
+                  </div>
+                  <div class="col-12">
+                    <label for="contactMessage" class="form-label fw-semibold small">Message</label>
+                    <textarea class="form-control" id="contactMessage" rows="5" placeholder="Tell us about your dream trip..." required></textarea>
+                  </div>
+                  <div class="col-12">
+                    <button type="submit" class="btn-getstarted px-5 py-3 w-100">
+                      <i class="bi bi-send me-2"></i>Send Message
+                    </button>
+                  </div>
+                </div>
+                <div id="contactSuccess" class="alert alert-success mt-3 d-none mb-0" role="alert">
+                  <i class="bi bi-check-circle-fill me-2"></i>Thank you! Your message has been sent. Our travel team will reply shortly.
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Booking Modal -->
+  <div class="modal fade" id="bookingModal" tabindex="-1" aria-labelledby="bookingModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header modal-header-custom">
+          <div>
+            <h5 class="modal-title" id="bookingModalLabel"><i class="bi bi-compass me-2 text-success"></i>Book Your Expedition</h5>
+            <p class="small text-white-50 mb-0">Reserve your spot or request a tailored itinerary—no payment due today.</p>
+          </div>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-4 p-md-5">
+          <form id="bookingForm">
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label for="bookName" class="form-label fw-semibold small">Full Name</label>
+                <input type="text" class="form-control" id="bookName" placeholder="Jordan Taylor" required />
+              </div>
+              <div class="col-md-6">
+                <label for="bookEmail" class="form-label fw-semibold small">Email Address</label>
+                <input type="email" class="form-control" id="bookEmail" placeholder="jordan@example.com" required />
+              </div>
+              <div class="col-md-6">
+                <label for="bookPhone" class="form-label fw-semibold small">Phone Number</label>
+                <input type="tel" class="form-control" id="bookPhone" placeholder="+1 (555) 000-0000" required />
+              </div>
+              <div class="col-md-6">
+                <label for="bookTour" class="form-label fw-semibold small">Select Tour / Destination</label>
+                <select class="form-select" id="bookTour" required>
+                  <option value="" disabled selected>Choose an expedition...</option>
+                  <option value="Summit Peak Expedition (Switzerland)">Summit Peak Expedition (Switzerland)</option>
+                  <option value="Tropical Shoreline Escape (Philippines)">Tropical Shoreline Escape (Philippines)</option>
+                  <option value="Heritage Temple Discovery (Cambodia)">Heritage Temple Discovery (Cambodia)</option>
+                  <option value="Savanna Wildlife Voyage (Kenya)">Savanna Wildlife Voyage (Kenya)</option>
+                  <option value="Aurora Borealis Adventure (Norway)">Aurora Borealis Adventure (Norway)</option>
+                  <option value="Kyoto & Bamboo Trail (Japan)">Kyoto & Bamboo Trail (Japan)</option>
+                  <option value="Custom Bespoke Itinerary">Custom Bespoke Itinerary</option>
+                </select>
+              </div>
+              <div class="col-md-4">
+                <label for="bookStart" class="form-label fw-semibold small">Arrival Date</label>
+                <input type="date" class="form-control" id="bookStart" required />
+              </div>
+              <div class="col-md-4">
+                <label for="bookEnd" class="form-label fw-semibold small">Departure Date</label>
+                <input type="date" class="form-control" id="bookEnd" required />
+              </div>
+              <div class="col-md-4">
+                <label for="bookGuests" class="form-label fw-semibold small">Travelers</label>
+                <input type="number" class="form-control" id="bookGuests" min="1" max="20" value="2" required />
+              </div>
+              <div class="col-12">
+                <label for="bookNotes" class="form-label fw-semibold small">Special Requests (Optional)</label>
+                <textarea class="form-control" id="bookNotes" rows="3" placeholder="Dietary preferences, celebrations, room requests..."></textarea>
+              </div>
+              <div class="col-12 mt-4">
+                <button type="submit" class="btn-getstarted w-100 py-3 fs-6">
+                  <i class="bi bi-check2-circle me-2"></i>Confirm Booking Request
+                </button>
+              </div>
+            </div>
+          </form>
+
+          <div id="bookingSuccess" class="text-center py-4 d-none">
+            <i class="bi bi-check-circle-fill text-success" style="font-size: 3.5rem;"></i>
+            <h4 class="mt-3 fw-bold">Booking Request Received!</h4>
+            <p class="text-muted mb-4">Thank you for choosing Nomadica. A travel specialist will email you a detailed itinerary and quote within 24 hours.</p>
+            <button type="button" class="btn-getstarted px-4" data-bs-dismiss="modal">Close</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer id="footer" class="footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4 col-md-6">
+          <span class="sitename">Nomadica<span>.</span></span>
+          <p class="mb-4">Crafting unforgettable, sustainable luxury expeditions across more than 120 destinations worldwide.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+        <div class="col-lg-2 col-md-6">
+          <h4 class="h6 fw-bold mb-3">Company</h4>
+          <ul>
+            <li><a href="#travel-hero">Home</a></li>
+            <li><a href="#why-us">About Us</a></li>
+            <li><a href="#featured-destinations">Destinations</a></li>
+            <li><a href="#featured-tours">Tours</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <h4 class="h6 fw-bold mb-3">Support</h4>
+          <ul>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#faq">FAQs</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+            <li><a href="#" data-bs-toggle="modal" data-bs-target="#bookingModal">Book a Trip</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <h4 class="h6 fw-bold mb-3">Contact Us</h4>
+          <p class="small mb-2"><i class="bi bi-geo-alt text-success me-2"></i>A108 Adam Street Suite 400</p>
+          <p class="small mb-2"><i class="bi bi-envelope text-success me-2"></i>hello@nomadicatravel.example</p>
+          <p class="small mb-0"><i class="bi bi-telephone text-success me-2"></i>+1 (555) 234-5678</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom text-center">
+        <p class="mb-0">&copy; <span id="year"></span> <strong>Nomadica</strong>. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+
+  <script>
+    // Init AOS animations
+    AOS.init({
+      duration: 750,
+      easing: 'ease-out-cubic',
+      once: true,
+      offset: 60
+    });
+
+    // Init Typed.js headline animation
+    new Typed('#typed', {
+      strings: ['the Ordinary', 'Every Horizon', 'Your Imagination'],
+      typeSpeed: 65,
+      backSpeed: 40,
+      backDelay: 2200,
+      loop: true
+    });
+
+    // Header scroll effect
+    const header = document.getElementById('header');
+    window.addEventListener('scroll', () => {
+      header.classList.toggle('scrolled', window.scrollY > 40);
+    });
+
+    // Mobile navigation toggle & auto-close helper
+    const mobileToggle = document.querySelector('.mobile-nav-toggle');
+    const navmenu = document.getElementById('navmenu');
+
+    function closeMobileMenu() {
+      navmenu.classList.remove('mobile-active');
+      mobileToggle.classList.add('bi-list');
+      mobileToggle.classList.remove('bi-x');
+    }
+
+    mobileToggle.addEventListener('click', () => {
+      const isOpen = navmenu.classList.toggle('mobile-active');
+      mobileToggle.classList.toggle('bi-list', !isOpen);
+      mobileToggle.classList.toggle('bi-x', isOpen);
+    });
+
+    // Close mobile menu and show hamburger icon whenever any nav link or mobile Get Started button is clicked
+    document.querySelectorAll('#navmenu a.nav-link-item, .open-booking-btn').forEach(el => {
+      el.addEventListener('click', () => {
+        if (window.innerWidth < 1200) {
+          closeMobileMenu();
+        }
+      });
+    });
+
+    // Pre-select tour when clicking "Book Tour" on any tour card
+    document.querySelectorAll('.book-link[data-tour]').forEach(link => {
+      link.addEventListener('click', () => {
+        const selectedTour = link.getAttribute('data-tour');
+        const tourSelect = document.getElementById('bookTour');
+        if (tourSelect && selectedTour) {
+          tourSelect.value = selectedTour;
+        }
+      });
+    });
+
+    // Reset Booking Modal state whenever it reopens
+    const bookingModalEl = document.getElementById('bookingModal');
+    const bookingForm = document.getElementById('bookingForm');
+    const bookingSuccess = document.getElementById('bookingSuccess');
+
+    bookingModalEl.addEventListener('show.bs.modal', () => {
+      bookingForm.classList.remove('d-none');
+      bookingSuccess.classList.add('d-none');
+    });
+
+    // Booking form submission
+    bookingForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      bookingForm.classList.add('d-none');
+      bookingSuccess.classList.remove('d-none');
+      bookingForm.reset();
+    });
+
+    // Search form feedback
+    document.getElementById('tourSearchForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      document.getElementById('featured-tours').scrollIntoView({ behavior: 'smooth' });
+    });
+
+    // Contact form feedback
+    document.getElementById('contactForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const alertBox = document.getElementById('contactSuccess');
+      alertBox.classList.remove('d-none');
+      e.target.reset();
+    });
+
+    // Current year in footer
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
